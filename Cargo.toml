@@ -99,7 +99,7 @@ version = "0.26.0"
 version = "0.1.5"
 
 [dependencies.serde]
-version = "1.0.229"
+version = "1.0.230"
 features = ["derive"]
 
 [dependencies.tls-listener]
