@@ -31,7 +31,7 @@ default = ["tls"]
 tls = ["tls-listener/openssl"]
 
 [dependencies.anyhow]
-version = "1.0.105"
+version = "1.0.106"
 
 [dependencies.atomic-shim]
 version = "0.2.0"
